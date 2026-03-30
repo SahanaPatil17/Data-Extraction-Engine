@@ -1,0 +1,1489 @@
+2026-03-29 13:33:59  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:34:07  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:34:07  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:34:08  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:34:08  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:34:08  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:35:03  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:35:03  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:35:03  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:35:03  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:35:03  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:35:03  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:35:03  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:35:03  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:35:03  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:35:03  INFO      extractor.web_extractor — Web extraction started: https://quotes.toscrape.com/js
+2026-03-29 13:35:03  INFO      extractor.web_extractor — Web extraction started: https://quotes.toscrape.com/js
+2026-03-29 13:35:03  INFO      extractor.web_extractor — Web extraction started: https://quotes.toscrape.com/js
+2026-03-29 13:35:03  INFO      extractor.web_extractor — Web extraction started: https://quotes.toscrape.com/js
+2026-03-29 13:35:03  INFO      extractor.web_extractor — Web extraction started: https://quotes.toscrape.com/js
+2026-03-29 13:35:03  DEBUG     asyncio — Using selector: SelectSelector
+2026-03-29 13:35:03  DEBUG     asyncio — Using selector: SelectSelector
+2026-03-29 13:35:03  DEBUG     asyncio — Using selector: SelectSelector
+2026-03-29 13:35:03  DEBUG     asyncio — Using selector: SelectSelector
+2026-03-29 13:35:03  DEBUG     asyncio — Using selector: SelectSelector
+2026-03-29 13:35:03  ERROR     asyncio — Task exception was never retrieved
+future: <Task finished name='Task-433' coro=<Connection.run() done, defined at C:\Users\Sahana Patil\AppData\Roaming\Python\Python311\site-packages\playwright\_impl\_connection.py:305> exception=NotImplementedError()>
+Traceback (most recent call last):
+  File "C:\Users\Sahana Patil\AppData\Roaming\Python\Python311\site-packages\playwright\_impl\_connection.py", line 312, in run
+    await self._transport.connect()
+  File "C:\Users\Sahana Patil\AppData\Roaming\Python\Python311\site-packages\playwright\_impl\_transport.py", line 133, in connect
+    raise exc
+  File "C:\Users\Sahana Patil\AppData\Roaming\Python\Python311\site-packages\playwright\_impl\_transport.py", line 120, in connect
+    self._proc = await asyncio.create_subprocess_exec(
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\subprocess.py", line 221, in create_subprocess_exec
+    transport, protocol = await loop.subprocess_exec(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\base_events.py", line 1694, in subprocess_exec
+    transport = await self._make_subprocess_transport(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\base_events.py", line 502, in _make_subprocess_transport
+    raise NotImplementedError
+NotImplementedError
+2026-03-29 13:35:03  ERROR     asyncio — Task exception was never retrieved
+future: <Task finished name='Task-433' coro=<Connection.run() done, defined at C:\Users\Sahana Patil\AppData\Roaming\Python\Python311\site-packages\playwright\_impl\_connection.py:305> exception=NotImplementedError()>
+Traceback (most recent call last):
+  File "C:\Users\Sahana Patil\AppData\Roaming\Python\Python311\site-packages\playwright\_impl\_connection.py", line 312, in run
+    await self._transport.connect()
+  File "C:\Users\Sahana Patil\AppData\Roaming\Python\Python311\site-packages\playwright\_impl\_transport.py", line 133, in connect
+    raise exc
+  File "C:\Users\Sahana Patil\AppData\Roaming\Python\Python311\site-packages\playwright\_impl\_transport.py", line 120, in connect
+    self._proc = await asyncio.create_subprocess_exec(
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\subprocess.py", line 221, in create_subprocess_exec
+    transport, protocol = await loop.subprocess_exec(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\base_events.py", line 1694, in subprocess_exec
+    transport = await self._make_subprocess_transport(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\base_events.py", line 502, in _make_subprocess_transport
+    raise NotImplementedError
+NotImplementedError
+2026-03-29 13:35:03  ERROR     asyncio — Task exception was never retrieved
+future: <Task finished name='Task-433' coro=<Connection.run() done, defined at C:\Users\Sahana Patil\AppData\Roaming\Python\Python311\site-packages\playwright\_impl\_connection.py:305> exception=NotImplementedError()>
+Traceback (most recent call last):
+  File "C:\Users\Sahana Patil\AppData\Roaming\Python\Python311\site-packages\playwright\_impl\_connection.py", line 312, in run
+    await self._transport.connect()
+  File "C:\Users\Sahana Patil\AppData\Roaming\Python\Python311\site-packages\playwright\_impl\_transport.py", line 133, in connect
+    raise exc
+  File "C:\Users\Sahana Patil\AppData\Roaming\Python\Python311\site-packages\playwright\_impl\_transport.py", line 120, in connect
+    self._proc = await asyncio.create_subprocess_exec(
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\subprocess.py", line 221, in create_subprocess_exec
+    transport, protocol = await loop.subprocess_exec(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\base_events.py", line 1694, in subprocess_exec
+    transport = await self._make_subprocess_transport(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\base_events.py", line 502, in _make_subprocess_transport
+    raise NotImplementedError
+NotImplementedError
+2026-03-29 13:35:03  ERROR     asyncio — Task exception was never retrieved
+future: <Task finished name='Task-433' coro=<Connection.run() done, defined at C:\Users\Sahana Patil\AppData\Roaming\Python\Python311\site-packages\playwright\_impl\_connection.py:305> exception=NotImplementedError()>
+Traceback (most recent call last):
+  File "C:\Users\Sahana Patil\AppData\Roaming\Python\Python311\site-packages\playwright\_impl\_connection.py", line 312, in run
+    await self._transport.connect()
+  File "C:\Users\Sahana Patil\AppData\Roaming\Python\Python311\site-packages\playwright\_impl\_transport.py", line 133, in connect
+    raise exc
+  File "C:\Users\Sahana Patil\AppData\Roaming\Python\Python311\site-packages\playwright\_impl\_transport.py", line 120, in connect
+    self._proc = await asyncio.create_subprocess_exec(
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\subprocess.py", line 221, in create_subprocess_exec
+    transport, protocol = await loop.subprocess_exec(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\base_events.py", line 1694, in subprocess_exec
+    transport = await self._make_subprocess_transport(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\base_events.py", line 502, in _make_subprocess_transport
+    raise NotImplementedError
+NotImplementedError
+2026-03-29 13:35:03  ERROR     asyncio — Task exception was never retrieved
+future: <Task finished name='Task-433' coro=<Connection.run() done, defined at C:\Users\Sahana Patil\AppData\Roaming\Python\Python311\site-packages\playwright\_impl\_connection.py:305> exception=NotImplementedError()>
+Traceback (most recent call last):
+  File "C:\Users\Sahana Patil\AppData\Roaming\Python\Python311\site-packages\playwright\_impl\_connection.py", line 312, in run
+    await self._transport.connect()
+  File "C:\Users\Sahana Patil\AppData\Roaming\Python\Python311\site-packages\playwright\_impl\_transport.py", line 133, in connect
+    raise exc
+  File "C:\Users\Sahana Patil\AppData\Roaming\Python\Python311\site-packages\playwright\_impl\_transport.py", line 120, in connect
+    self._proc = await asyncio.create_subprocess_exec(
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\subprocess.py", line 221, in create_subprocess_exec
+    transport, protocol = await loop.subprocess_exec(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\base_events.py", line 1694, in subprocess_exec
+    transport = await self._make_subprocess_transport(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\base_events.py", line 502, in _make_subprocess_transport
+    raise NotImplementedError
+NotImplementedError
+2026-03-29 13:35:03  ERROR     __main__ — Extraction failed for https://quotes.toscrape.com/js
+Traceback (most recent call last):
+  File "C:\Users\Sahana Patil\Desktop\Data_Extraction_Engine\src\app.py", line 125, in <module>
+    raw = extract_web(input_data)
+          ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Sahana Patil\Desktop\Data_Extraction_Engine\src\extractor\web_extractor.py", line 177, in extract_web
+    results = asyncio.run(_extract_batch_async([url]))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\runners.py", line 190, in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\base_events.py", line 653, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\Sahana Patil\Desktop\Data_Extraction_Engine\src\extractor\web_extractor.py", line 141, in _extract_batch_async
+    async with async_playwright() as pw:
+  File "C:\Users\Sahana Patil\AppData\Roaming\Python\Python311\site-packages\playwright\async_api\_context_manager.py", line 46, in __aenter__
+    playwright = AsyncPlaywright(next(iter(done)).result())
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Sahana Patil\AppData\Roaming\Python\Python311\site-packages\playwright\_impl\_transport.py", line 120, in connect
+    self._proc = await asyncio.create_subprocess_exec(
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\subprocess.py", line 221, in create_subprocess_exec
+    transport, protocol = await loop.subprocess_exec(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\base_events.py", line 1694, in subprocess_exec
+    transport = await self._make_subprocess_transport(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\base_events.py", line 502, in _make_subprocess_transport
+    raise NotImplementedError
+NotImplementedError
+2026-03-29 13:35:03  ERROR     __main__ — Extraction failed for https://quotes.toscrape.com/js
+Traceback (most recent call last):
+  File "C:\Users\Sahana Patil\Desktop\Data_Extraction_Engine\src\app.py", line 125, in <module>
+    raw = extract_web(input_data)
+          ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Sahana Patil\Desktop\Data_Extraction_Engine\src\extractor\web_extractor.py", line 177, in extract_web
+    results = asyncio.run(_extract_batch_async([url]))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\runners.py", line 190, in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\base_events.py", line 653, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\Sahana Patil\Desktop\Data_Extraction_Engine\src\extractor\web_extractor.py", line 141, in _extract_batch_async
+    async with async_playwright() as pw:
+  File "C:\Users\Sahana Patil\AppData\Roaming\Python\Python311\site-packages\playwright\async_api\_context_manager.py", line 46, in __aenter__
+    playwright = AsyncPlaywright(next(iter(done)).result())
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Sahana Patil\AppData\Roaming\Python\Python311\site-packages\playwright\_impl\_transport.py", line 120, in connect
+    self._proc = await asyncio.create_subprocess_exec(
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\subprocess.py", line 221, in create_subprocess_exec
+    transport, protocol = await loop.subprocess_exec(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\base_events.py", line 1694, in subprocess_exec
+    transport = await self._make_subprocess_transport(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\base_events.py", line 502, in _make_subprocess_transport
+    raise NotImplementedError
+NotImplementedError
+2026-03-29 13:35:03  ERROR     __main__ — Extraction failed for https://quotes.toscrape.com/js
+Traceback (most recent call last):
+  File "C:\Users\Sahana Patil\Desktop\Data_Extraction_Engine\src\app.py", line 125, in <module>
+    raw = extract_web(input_data)
+          ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Sahana Patil\Desktop\Data_Extraction_Engine\src\extractor\web_extractor.py", line 177, in extract_web
+    results = asyncio.run(_extract_batch_async([url]))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\runners.py", line 190, in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\base_events.py", line 653, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\Sahana Patil\Desktop\Data_Extraction_Engine\src\extractor\web_extractor.py", line 141, in _extract_batch_async
+    async with async_playwright() as pw:
+  File "C:\Users\Sahana Patil\AppData\Roaming\Python\Python311\site-packages\playwright\async_api\_context_manager.py", line 46, in __aenter__
+    playwright = AsyncPlaywright(next(iter(done)).result())
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Sahana Patil\AppData\Roaming\Python\Python311\site-packages\playwright\_impl\_transport.py", line 120, in connect
+    self._proc = await asyncio.create_subprocess_exec(
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\subprocess.py", line 221, in create_subprocess_exec
+    transport, protocol = await loop.subprocess_exec(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\base_events.py", line 1694, in subprocess_exec
+    transport = await self._make_subprocess_transport(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\base_events.py", line 502, in _make_subprocess_transport
+    raise NotImplementedError
+NotImplementedError
+2026-03-29 13:35:03  ERROR     __main__ — Extraction failed for https://quotes.toscrape.com/js
+Traceback (most recent call last):
+  File "C:\Users\Sahana Patil\Desktop\Data_Extraction_Engine\src\app.py", line 125, in <module>
+    raw = extract_web(input_data)
+          ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Sahana Patil\Desktop\Data_Extraction_Engine\src\extractor\web_extractor.py", line 177, in extract_web
+    results = asyncio.run(_extract_batch_async([url]))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\runners.py", line 190, in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\base_events.py", line 653, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\Sahana Patil\Desktop\Data_Extraction_Engine\src\extractor\web_extractor.py", line 141, in _extract_batch_async
+    async with async_playwright() as pw:
+  File "C:\Users\Sahana Patil\AppData\Roaming\Python\Python311\site-packages\playwright\async_api\_context_manager.py", line 46, in __aenter__
+    playwright = AsyncPlaywright(next(iter(done)).result())
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Sahana Patil\AppData\Roaming\Python\Python311\site-packages\playwright\_impl\_transport.py", line 120, in connect
+    self._proc = await asyncio.create_subprocess_exec(
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\subprocess.py", line 221, in create_subprocess_exec
+    transport, protocol = await loop.subprocess_exec(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\base_events.py", line 1694, in subprocess_exec
+    transport = await self._make_subprocess_transport(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\base_events.py", line 502, in _make_subprocess_transport
+    raise NotImplementedError
+NotImplementedError
+2026-03-29 13:35:03  ERROR     __main__ — Extraction failed for https://quotes.toscrape.com/js
+Traceback (most recent call last):
+  File "C:\Users\Sahana Patil\Desktop\Data_Extraction_Engine\src\app.py", line 125, in <module>
+    raw = extract_web(input_data)
+          ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Sahana Patil\Desktop\Data_Extraction_Engine\src\extractor\web_extractor.py", line 177, in extract_web
+    results = asyncio.run(_extract_batch_async([url]))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\runners.py", line 190, in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\base_events.py", line 653, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\Sahana Patil\Desktop\Data_Extraction_Engine\src\extractor\web_extractor.py", line 141, in _extract_batch_async
+    async with async_playwright() as pw:
+  File "C:\Users\Sahana Patil\AppData\Roaming\Python\Python311\site-packages\playwright\async_api\_context_manager.py", line 46, in __aenter__
+    playwright = AsyncPlaywright(next(iter(done)).result())
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Sahana Patil\AppData\Roaming\Python\Python311\site-packages\playwright\_impl\_transport.py", line 120, in connect
+    self._proc = await asyncio.create_subprocess_exec(
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\subprocess.py", line 221, in create_subprocess_exec
+    transport, protocol = await loop.subprocess_exec(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\base_events.py", line 1694, in subprocess_exec
+    transport = await self._make_subprocess_transport(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\base_events.py", line 502, in _make_subprocess_transport
+    raise NotImplementedError
+NotImplementedError
+2026-03-29 13:35:13  DEBUG     git.cmd — Popen(['git', 'version'], cwd=C:\Users\Sahana Patil\Desktop\Data_Extraction_Engine\src, stdin=None, shell=False, universal_newlines=False)
+2026-03-29 13:35:13  DEBUG     git.cmd — Popen(['git', 'version'], cwd=C:\Users\Sahana Patil\Desktop\Data_Extraction_Engine\src, stdin=None, shell=False, universal_newlines=False)
+2026-03-29 13:35:13  DEBUG     git.cmd — Popen(['git', 'version'], cwd=C:\Users\Sahana Patil\Desktop\Data_Extraction_Engine\src, stdin=None, shell=False, universal_newlines=False)
+2026-03-29 13:35:13  DEBUG     git.cmd — Popen(['git', 'version'], cwd=C:\Users\Sahana Patil\Desktop\Data_Extraction_Engine\src, stdin=None, shell=False, universal_newlines=False)
+2026-03-29 13:35:13  DEBUG     git.cmd — Popen(['git', 'version'], cwd=C:\Users\Sahana Patil\Desktop\Data_Extraction_Engine\src, stdin=None, shell=False, universal_newlines=False)
+2026-03-29 13:35:13  DEBUG     git.cmd — Popen(['git', 'version'], cwd=C:\Users\Sahana Patil\Desktop\Data_Extraction_Engine\src, stdin=None, shell=False, universal_newlines=False)
+2026-03-29 13:35:13  DEBUG     git.cmd — Popen(['git', 'version'], cwd=C:\Users\Sahana Patil\Desktop\Data_Extraction_Engine\src, stdin=None, shell=False, universal_newlines=False)
+2026-03-29 13:35:13  DEBUG     git.cmd — Popen(['git', 'version'], cwd=C:\Users\Sahana Patil\Desktop\Data_Extraction_Engine\src, stdin=None, shell=False, universal_newlines=False)
+2026-03-29 13:35:13  DEBUG     git.cmd — Popen(['git', 'version'], cwd=C:\Users\Sahana Patil\Desktop\Data_Extraction_Engine\src, stdin=None, shell=False, universal_newlines=False)
+2026-03-29 13:35:13  DEBUG     git.cmd — Popen(['git', 'version'], cwd=C:\Users\Sahana Patil\Desktop\Data_Extraction_Engine\src, stdin=None, shell=False, universal_newlines=False)
+2026-03-29 13:35:13  DEBUG     git.util — sys.platform='win32', git_executable='git'
+2026-03-29 13:35:13  DEBUG     git.util — sys.platform='win32', git_executable='git'
+2026-03-29 13:35:13  DEBUG     git.util — sys.platform='win32', git_executable='git'
+2026-03-29 13:35:13  DEBUG     git.util — sys.platform='win32', git_executable='git'
+2026-03-29 13:35:13  DEBUG     git.util — sys.platform='win32', git_executable='git'
+2026-03-29 13:35:41  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:35:41  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:35:41  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:35:41  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:35:41  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:35:41  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:35:45  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:35:45  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:35:45  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:35:45  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:35:45  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:35:45  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:35:45  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:35:45  INFO      extractor.pdf_extractor — PDF extraction started: C:\Users\SAHANA~1\AppData\Local\Temp\Problem_statement_for_ai_internship_training_project.pdf
+2026-03-29 13:35:45  INFO      extractor.pdf_extractor — PDF extraction started: C:\Users\SAHANA~1\AppData\Local\Temp\Problem_statement_for_ai_internship_training_project.pdf
+2026-03-29 13:35:45  INFO      extractor.pdf_extractor — PDF extraction started: C:\Users\SAHANA~1\AppData\Local\Temp\Problem_statement_for_ai_internship_training_project.pdf
+2026-03-29 13:35:45  INFO      extractor.pdf_extractor — PDF extraction started: C:\Users\SAHANA~1\AppData\Local\Temp\Problem_statement_for_ai_internship_training_project.pdf
+2026-03-29 13:35:45  INFO      extractor.pdf_extractor — PDF extraction started: C:\Users\SAHANA~1\AppData\Local\Temp\Problem_statement_for_ai_internship_training_project.pdf
+2026-03-29 13:35:45  INFO      extractor.pdf_extractor — PDF extraction started: C:\Users\SAHANA~1\AppData\Local\Temp\Problem_statement_for_ai_internship_training_project.pdf
+2026-03-29 13:35:45  INFO      extractor.pdf_extractor — PDF extraction started: C:\Users\SAHANA~1\AppData\Local\Temp\Problem_statement_for_ai_internship_training_project.pdf
+2026-03-29 13:36:20  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:36:20  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:36:20  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:36:20  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:36:20  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:36:20  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:36:20  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:36:20  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:36:36  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:36:36  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:36:36  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:36:36  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:36:36  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:36:36  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:36:36  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:36:36  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:36:36  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:36:36  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:36:36  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:36:36  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:36:36  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:36:36  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:36:36  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:36:36  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:36:36  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:36:36  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:36:36  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:36:36  INFO      extractor.web_extractor — Web extraction started: https://the-internet.herokuapp.com/tables
+2026-03-29 13:36:36  INFO      extractor.web_extractor — Web extraction started: https://the-internet.herokuapp.com/tables
+2026-03-29 13:36:36  INFO      extractor.web_extractor — Web extraction started: https://the-internet.herokuapp.com/tables
+2026-03-29 13:36:36  INFO      extractor.web_extractor — Web extraction started: https://the-internet.herokuapp.com/tables
+2026-03-29 13:36:36  INFO      extractor.web_extractor — Web extraction started: https://the-internet.herokuapp.com/tables
+2026-03-29 13:36:36  INFO      extractor.web_extractor — Web extraction started: https://the-internet.herokuapp.com/tables
+2026-03-29 13:36:36  INFO      extractor.web_extractor — Web extraction started: https://the-internet.herokuapp.com/tables
+2026-03-29 13:36:36  INFO      extractor.web_extractor — Web extraction started: https://the-internet.herokuapp.com/tables
+2026-03-29 13:36:36  INFO      extractor.web_extractor — Web extraction started: https://the-internet.herokuapp.com/tables
+2026-03-29 13:36:36  INFO      extractor.web_extractor — Web extraction started: https://the-internet.herokuapp.com/tables
+2026-03-29 13:36:36  DEBUG     asyncio — Using selector: SelectSelector
+2026-03-29 13:36:36  DEBUG     asyncio — Using selector: SelectSelector
+2026-03-29 13:36:36  DEBUG     asyncio — Using selector: SelectSelector
+2026-03-29 13:36:36  DEBUG     asyncio — Using selector: SelectSelector
+2026-03-29 13:36:36  DEBUG     asyncio — Using selector: SelectSelector
+2026-03-29 13:36:36  DEBUG     asyncio — Using selector: SelectSelector
+2026-03-29 13:36:36  DEBUG     asyncio — Using selector: SelectSelector
+2026-03-29 13:36:36  DEBUG     asyncio — Using selector: SelectSelector
+2026-03-29 13:36:36  DEBUG     asyncio — Using selector: SelectSelector
+2026-03-29 13:36:36  DEBUG     asyncio — Using selector: SelectSelector
+2026-03-29 13:36:36  ERROR     asyncio — Task exception was never retrieved
+future: <Task finished name='Task-979' coro=<Connection.run() done, defined at C:\Users\Sahana Patil\AppData\Roaming\Python\Python311\site-packages\playwright\_impl\_connection.py:305> exception=NotImplementedError()>
+Traceback (most recent call last):
+  File "C:\Users\Sahana Patil\AppData\Roaming\Python\Python311\site-packages\playwright\_impl\_connection.py", line 312, in run
+    await self._transport.connect()
+  File "C:\Users\Sahana Patil\AppData\Roaming\Python\Python311\site-packages\playwright\_impl\_transport.py", line 133, in connect
+    raise exc
+  File "C:\Users\Sahana Patil\AppData\Roaming\Python\Python311\site-packages\playwright\_impl\_transport.py", line 120, in connect
+    self._proc = await asyncio.create_subprocess_exec(
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\subprocess.py", line 221, in create_subprocess_exec
+    transport, protocol = await loop.subprocess_exec(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\base_events.py", line 1694, in subprocess_exec
+    transport = await self._make_subprocess_transport(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\base_events.py", line 502, in _make_subprocess_transport
+    raise NotImplementedError
+NotImplementedError
+2026-03-29 13:36:36  ERROR     asyncio — Task exception was never retrieved
+future: <Task finished name='Task-979' coro=<Connection.run() done, defined at C:\Users\Sahana Patil\AppData\Roaming\Python\Python311\site-packages\playwright\_impl\_connection.py:305> exception=NotImplementedError()>
+Traceback (most recent call last):
+  File "C:\Users\Sahana Patil\AppData\Roaming\Python\Python311\site-packages\playwright\_impl\_connection.py", line 312, in run
+    await self._transport.connect()
+  File "C:\Users\Sahana Patil\AppData\Roaming\Python\Python311\site-packages\playwright\_impl\_transport.py", line 133, in connect
+    raise exc
+  File "C:\Users\Sahana Patil\AppData\Roaming\Python\Python311\site-packages\playwright\_impl\_transport.py", line 120, in connect
+    self._proc = await asyncio.create_subprocess_exec(
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\subprocess.py", line 221, in create_subprocess_exec
+    transport, protocol = await loop.subprocess_exec(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\base_events.py", line 1694, in subprocess_exec
+    transport = await self._make_subprocess_transport(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\base_events.py", line 502, in _make_subprocess_transport
+    raise NotImplementedError
+NotImplementedError
+2026-03-29 13:36:36  ERROR     asyncio — Task exception was never retrieved
+future: <Task finished name='Task-979' coro=<Connection.run() done, defined at C:\Users\Sahana Patil\AppData\Roaming\Python\Python311\site-packages\playwright\_impl\_connection.py:305> exception=NotImplementedError()>
+Traceback (most recent call last):
+  File "C:\Users\Sahana Patil\AppData\Roaming\Python\Python311\site-packages\playwright\_impl\_connection.py", line 312, in run
+    await self._transport.connect()
+  File "C:\Users\Sahana Patil\AppData\Roaming\Python\Python311\site-packages\playwright\_impl\_transport.py", line 133, in connect
+    raise exc
+  File "C:\Users\Sahana Patil\AppData\Roaming\Python\Python311\site-packages\playwright\_impl\_transport.py", line 120, in connect
+    self._proc = await asyncio.create_subprocess_exec(
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\subprocess.py", line 221, in create_subprocess_exec
+    transport, protocol = await loop.subprocess_exec(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\base_events.py", line 1694, in subprocess_exec
+    transport = await self._make_subprocess_transport(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\base_events.py", line 502, in _make_subprocess_transport
+    raise NotImplementedError
+NotImplementedError
+2026-03-29 13:36:36  ERROR     asyncio — Task exception was never retrieved
+future: <Task finished name='Task-979' coro=<Connection.run() done, defined at C:\Users\Sahana Patil\AppData\Roaming\Python\Python311\site-packages\playwright\_impl\_connection.py:305> exception=NotImplementedError()>
+Traceback (most recent call last):
+  File "C:\Users\Sahana Patil\AppData\Roaming\Python\Python311\site-packages\playwright\_impl\_connection.py", line 312, in run
+    await self._transport.connect()
+  File "C:\Users\Sahana Patil\AppData\Roaming\Python\Python311\site-packages\playwright\_impl\_transport.py", line 133, in connect
+    raise exc
+  File "C:\Users\Sahana Patil\AppData\Roaming\Python\Python311\site-packages\playwright\_impl\_transport.py", line 120, in connect
+    self._proc = await asyncio.create_subprocess_exec(
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\subprocess.py", line 221, in create_subprocess_exec
+    transport, protocol = await loop.subprocess_exec(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\base_events.py", line 1694, in subprocess_exec
+    transport = await self._make_subprocess_transport(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\base_events.py", line 502, in _make_subprocess_transport
+    raise NotImplementedError
+NotImplementedError
+2026-03-29 13:36:36  ERROR     asyncio — Task exception was never retrieved
+future: <Task finished name='Task-979' coro=<Connection.run() done, defined at C:\Users\Sahana Patil\AppData\Roaming\Python\Python311\site-packages\playwright\_impl\_connection.py:305> exception=NotImplementedError()>
+Traceback (most recent call last):
+  File "C:\Users\Sahana Patil\AppData\Roaming\Python\Python311\site-packages\playwright\_impl\_connection.py", line 312, in run
+    await self._transport.connect()
+  File "C:\Users\Sahana Patil\AppData\Roaming\Python\Python311\site-packages\playwright\_impl\_transport.py", line 133, in connect
+    raise exc
+  File "C:\Users\Sahana Patil\AppData\Roaming\Python\Python311\site-packages\playwright\_impl\_transport.py", line 120, in connect
+    self._proc = await asyncio.create_subprocess_exec(
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\subprocess.py", line 221, in create_subprocess_exec
+    transport, protocol = await loop.subprocess_exec(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\base_events.py", line 1694, in subprocess_exec
+    transport = await self._make_subprocess_transport(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\base_events.py", line 502, in _make_subprocess_transport
+    raise NotImplementedError
+NotImplementedError
+2026-03-29 13:36:36  ERROR     asyncio — Task exception was never retrieved
+future: <Task finished name='Task-979' coro=<Connection.run() done, defined at C:\Users\Sahana Patil\AppData\Roaming\Python\Python311\site-packages\playwright\_impl\_connection.py:305> exception=NotImplementedError()>
+Traceback (most recent call last):
+  File "C:\Users\Sahana Patil\AppData\Roaming\Python\Python311\site-packages\playwright\_impl\_connection.py", line 312, in run
+    await self._transport.connect()
+  File "C:\Users\Sahana Patil\AppData\Roaming\Python\Python311\site-packages\playwright\_impl\_transport.py", line 133, in connect
+    raise exc
+  File "C:\Users\Sahana Patil\AppData\Roaming\Python\Python311\site-packages\playwright\_impl\_transport.py", line 120, in connect
+    self._proc = await asyncio.create_subprocess_exec(
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\subprocess.py", line 221, in create_subprocess_exec
+    transport, protocol = await loop.subprocess_exec(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\base_events.py", line 1694, in subprocess_exec
+    transport = await self._make_subprocess_transport(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\base_events.py", line 502, in _make_subprocess_transport
+    raise NotImplementedError
+NotImplementedError
+2026-03-29 13:36:36  ERROR     asyncio — Task exception was never retrieved
+future: <Task finished name='Task-979' coro=<Connection.run() done, defined at C:\Users\Sahana Patil\AppData\Roaming\Python\Python311\site-packages\playwright\_impl\_connection.py:305> exception=NotImplementedError()>
+Traceback (most recent call last):
+  File "C:\Users\Sahana Patil\AppData\Roaming\Python\Python311\site-packages\playwright\_impl\_connection.py", line 312, in run
+    await self._transport.connect()
+  File "C:\Users\Sahana Patil\AppData\Roaming\Python\Python311\site-packages\playwright\_impl\_transport.py", line 133, in connect
+    raise exc
+  File "C:\Users\Sahana Patil\AppData\Roaming\Python\Python311\site-packages\playwright\_impl\_transport.py", line 120, in connect
+    self._proc = await asyncio.create_subprocess_exec(
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\subprocess.py", line 221, in create_subprocess_exec
+    transport, protocol = await loop.subprocess_exec(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\base_events.py", line 1694, in subprocess_exec
+    transport = await self._make_subprocess_transport(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\base_events.py", line 502, in _make_subprocess_transport
+    raise NotImplementedError
+NotImplementedError
+2026-03-29 13:36:36  ERROR     asyncio — Task exception was never retrieved
+future: <Task finished name='Task-979' coro=<Connection.run() done, defined at C:\Users\Sahana Patil\AppData\Roaming\Python\Python311\site-packages\playwright\_impl\_connection.py:305> exception=NotImplementedError()>
+Traceback (most recent call last):
+  File "C:\Users\Sahana Patil\AppData\Roaming\Python\Python311\site-packages\playwright\_impl\_connection.py", line 312, in run
+    await self._transport.connect()
+  File "C:\Users\Sahana Patil\AppData\Roaming\Python\Python311\site-packages\playwright\_impl\_transport.py", line 133, in connect
+    raise exc
+  File "C:\Users\Sahana Patil\AppData\Roaming\Python\Python311\site-packages\playwright\_impl\_transport.py", line 120, in connect
+    self._proc = await asyncio.create_subprocess_exec(
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\subprocess.py", line 221, in create_subprocess_exec
+    transport, protocol = await loop.subprocess_exec(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\base_events.py", line 1694, in subprocess_exec
+    transport = await self._make_subprocess_transport(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\base_events.py", line 502, in _make_subprocess_transport
+    raise NotImplementedError
+NotImplementedError
+2026-03-29 13:36:36  ERROR     asyncio — Task exception was never retrieved
+future: <Task finished name='Task-979' coro=<Connection.run() done, defined at C:\Users\Sahana Patil\AppData\Roaming\Python\Python311\site-packages\playwright\_impl\_connection.py:305> exception=NotImplementedError()>
+Traceback (most recent call last):
+  File "C:\Users\Sahana Patil\AppData\Roaming\Python\Python311\site-packages\playwright\_impl\_connection.py", line 312, in run
+    await self._transport.connect()
+  File "C:\Users\Sahana Patil\AppData\Roaming\Python\Python311\site-packages\playwright\_impl\_transport.py", line 133, in connect
+    raise exc
+  File "C:\Users\Sahana Patil\AppData\Roaming\Python\Python311\site-packages\playwright\_impl\_transport.py", line 120, in connect
+    self._proc = await asyncio.create_subprocess_exec(
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\subprocess.py", line 221, in create_subprocess_exec
+    transport, protocol = await loop.subprocess_exec(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\base_events.py", line 1694, in subprocess_exec
+    transport = await self._make_subprocess_transport(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\base_events.py", line 502, in _make_subprocess_transport
+    raise NotImplementedError
+NotImplementedError
+2026-03-29 13:36:36  ERROR     asyncio — Task exception was never retrieved
+future: <Task finished name='Task-979' coro=<Connection.run() done, defined at C:\Users\Sahana Patil\AppData\Roaming\Python\Python311\site-packages\playwright\_impl\_connection.py:305> exception=NotImplementedError()>
+Traceback (most recent call last):
+  File "C:\Users\Sahana Patil\AppData\Roaming\Python\Python311\site-packages\playwright\_impl\_connection.py", line 312, in run
+    await self._transport.connect()
+  File "C:\Users\Sahana Patil\AppData\Roaming\Python\Python311\site-packages\playwright\_impl\_transport.py", line 133, in connect
+    raise exc
+  File "C:\Users\Sahana Patil\AppData\Roaming\Python\Python311\site-packages\playwright\_impl\_transport.py", line 120, in connect
+    self._proc = await asyncio.create_subprocess_exec(
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\subprocess.py", line 221, in create_subprocess_exec
+    transport, protocol = await loop.subprocess_exec(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\base_events.py", line 1694, in subprocess_exec
+    transport = await self._make_subprocess_transport(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\base_events.py", line 502, in _make_subprocess_transport
+    raise NotImplementedError
+NotImplementedError
+2026-03-29 13:36:36  ERROR     __main__ — Extraction failed for https://the-internet.herokuapp.com/tables
+Traceback (most recent call last):
+  File "C:\Users\Sahana Patil\Desktop\Data_Extraction_Engine\src\app.py", line 125, in <module>
+    raw = extract_web(input_data)
+          ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Sahana Patil\Desktop\Data_Extraction_Engine\src\extractor\web_extractor.py", line 177, in extract_web
+    results = asyncio.run(_extract_batch_async([url]))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\runners.py", line 190, in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\base_events.py", line 653, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\Sahana Patil\Desktop\Data_Extraction_Engine\src\extractor\web_extractor.py", line 141, in _extract_batch_async
+    async with async_playwright() as pw:
+  File "C:\Users\Sahana Patil\AppData\Roaming\Python\Python311\site-packages\playwright\async_api\_context_manager.py", line 46, in __aenter__
+    playwright = AsyncPlaywright(next(iter(done)).result())
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Sahana Patil\AppData\Roaming\Python\Python311\site-packages\playwright\_impl\_transport.py", line 120, in connect
+    self._proc = await asyncio.create_subprocess_exec(
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\subprocess.py", line 221, in create_subprocess_exec
+    transport, protocol = await loop.subprocess_exec(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\base_events.py", line 1694, in subprocess_exec
+    transport = await self._make_subprocess_transport(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\base_events.py", line 502, in _make_subprocess_transport
+    raise NotImplementedError
+NotImplementedError
+2026-03-29 13:36:36  ERROR     __main__ — Extraction failed for https://the-internet.herokuapp.com/tables
+Traceback (most recent call last):
+  File "C:\Users\Sahana Patil\Desktop\Data_Extraction_Engine\src\app.py", line 125, in <module>
+    raw = extract_web(input_data)
+          ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Sahana Patil\Desktop\Data_Extraction_Engine\src\extractor\web_extractor.py", line 177, in extract_web
+    results = asyncio.run(_extract_batch_async([url]))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\runners.py", line 190, in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\base_events.py", line 653, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\Sahana Patil\Desktop\Data_Extraction_Engine\src\extractor\web_extractor.py", line 141, in _extract_batch_async
+    async with async_playwright() as pw:
+  File "C:\Users\Sahana Patil\AppData\Roaming\Python\Python311\site-packages\playwright\async_api\_context_manager.py", line 46, in __aenter__
+    playwright = AsyncPlaywright(next(iter(done)).result())
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Sahana Patil\AppData\Roaming\Python\Python311\site-packages\playwright\_impl\_transport.py", line 120, in connect
+    self._proc = await asyncio.create_subprocess_exec(
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\subprocess.py", line 221, in create_subprocess_exec
+    transport, protocol = await loop.subprocess_exec(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\base_events.py", line 1694, in subprocess_exec
+    transport = await self._make_subprocess_transport(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\base_events.py", line 502, in _make_subprocess_transport
+    raise NotImplementedError
+NotImplementedError
+2026-03-29 13:36:36  ERROR     __main__ — Extraction failed for https://the-internet.herokuapp.com/tables
+Traceback (most recent call last):
+  File "C:\Users\Sahana Patil\Desktop\Data_Extraction_Engine\src\app.py", line 125, in <module>
+    raw = extract_web(input_data)
+          ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Sahana Patil\Desktop\Data_Extraction_Engine\src\extractor\web_extractor.py", line 177, in extract_web
+    results = asyncio.run(_extract_batch_async([url]))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\runners.py", line 190, in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\base_events.py", line 653, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\Sahana Patil\Desktop\Data_Extraction_Engine\src\extractor\web_extractor.py", line 141, in _extract_batch_async
+    async with async_playwright() as pw:
+  File "C:\Users\Sahana Patil\AppData\Roaming\Python\Python311\site-packages\playwright\async_api\_context_manager.py", line 46, in __aenter__
+    playwright = AsyncPlaywright(next(iter(done)).result())
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Sahana Patil\AppData\Roaming\Python\Python311\site-packages\playwright\_impl\_transport.py", line 120, in connect
+    self._proc = await asyncio.create_subprocess_exec(
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\subprocess.py", line 221, in create_subprocess_exec
+    transport, protocol = await loop.subprocess_exec(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\base_events.py", line 1694, in subprocess_exec
+    transport = await self._make_subprocess_transport(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\base_events.py", line 502, in _make_subprocess_transport
+    raise NotImplementedError
+NotImplementedError
+2026-03-29 13:36:36  ERROR     __main__ — Extraction failed for https://the-internet.herokuapp.com/tables
+Traceback (most recent call last):
+  File "C:\Users\Sahana Patil\Desktop\Data_Extraction_Engine\src\app.py", line 125, in <module>
+    raw = extract_web(input_data)
+          ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Sahana Patil\Desktop\Data_Extraction_Engine\src\extractor\web_extractor.py", line 177, in extract_web
+    results = asyncio.run(_extract_batch_async([url]))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\runners.py", line 190, in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\base_events.py", line 653, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\Sahana Patil\Desktop\Data_Extraction_Engine\src\extractor\web_extractor.py", line 141, in _extract_batch_async
+    async with async_playwright() as pw:
+  File "C:\Users\Sahana Patil\AppData\Roaming\Python\Python311\site-packages\playwright\async_api\_context_manager.py", line 46, in __aenter__
+    playwright = AsyncPlaywright(next(iter(done)).result())
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Sahana Patil\AppData\Roaming\Python\Python311\site-packages\playwright\_impl\_transport.py", line 120, in connect
+    self._proc = await asyncio.create_subprocess_exec(
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\subprocess.py", line 221, in create_subprocess_exec
+    transport, protocol = await loop.subprocess_exec(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\base_events.py", line 1694, in subprocess_exec
+    transport = await self._make_subprocess_transport(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\base_events.py", line 502, in _make_subprocess_transport
+    raise NotImplementedError
+NotImplementedError
+2026-03-29 13:36:36  ERROR     __main__ — Extraction failed for https://the-internet.herokuapp.com/tables
+Traceback (most recent call last):
+  File "C:\Users\Sahana Patil\Desktop\Data_Extraction_Engine\src\app.py", line 125, in <module>
+    raw = extract_web(input_data)
+          ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Sahana Patil\Desktop\Data_Extraction_Engine\src\extractor\web_extractor.py", line 177, in extract_web
+    results = asyncio.run(_extract_batch_async([url]))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\runners.py", line 190, in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\base_events.py", line 653, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\Sahana Patil\Desktop\Data_Extraction_Engine\src\extractor\web_extractor.py", line 141, in _extract_batch_async
+    async with async_playwright() as pw:
+  File "C:\Users\Sahana Patil\AppData\Roaming\Python\Python311\site-packages\playwright\async_api\_context_manager.py", line 46, in __aenter__
+    playwright = AsyncPlaywright(next(iter(done)).result())
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Sahana Patil\AppData\Roaming\Python\Python311\site-packages\playwright\_impl\_transport.py", line 120, in connect
+    self._proc = await asyncio.create_subprocess_exec(
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\subprocess.py", line 221, in create_subprocess_exec
+    transport, protocol = await loop.subprocess_exec(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\base_events.py", line 1694, in subprocess_exec
+    transport = await self._make_subprocess_transport(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\base_events.py", line 502, in _make_subprocess_transport
+    raise NotImplementedError
+NotImplementedError
+2026-03-29 13:36:36  ERROR     __main__ — Extraction failed for https://the-internet.herokuapp.com/tables
+Traceback (most recent call last):
+  File "C:\Users\Sahana Patil\Desktop\Data_Extraction_Engine\src\app.py", line 125, in <module>
+    raw = extract_web(input_data)
+          ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Sahana Patil\Desktop\Data_Extraction_Engine\src\extractor\web_extractor.py", line 177, in extract_web
+    results = asyncio.run(_extract_batch_async([url]))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\runners.py", line 190, in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\base_events.py", line 653, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\Sahana Patil\Desktop\Data_Extraction_Engine\src\extractor\web_extractor.py", line 141, in _extract_batch_async
+    async with async_playwright() as pw:
+  File "C:\Users\Sahana Patil\AppData\Roaming\Python\Python311\site-packages\playwright\async_api\_context_manager.py", line 46, in __aenter__
+    playwright = AsyncPlaywright(next(iter(done)).result())
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Sahana Patil\AppData\Roaming\Python\Python311\site-packages\playwright\_impl\_transport.py", line 120, in connect
+    self._proc = await asyncio.create_subprocess_exec(
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\subprocess.py", line 221, in create_subprocess_exec
+    transport, protocol = await loop.subprocess_exec(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\base_events.py", line 1694, in subprocess_exec
+    transport = await self._make_subprocess_transport(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\base_events.py", line 502, in _make_subprocess_transport
+    raise NotImplementedError
+NotImplementedError
+2026-03-29 13:36:36  ERROR     __main__ — Extraction failed for https://the-internet.herokuapp.com/tables
+Traceback (most recent call last):
+  File "C:\Users\Sahana Patil\Desktop\Data_Extraction_Engine\src\app.py", line 125, in <module>
+    raw = extract_web(input_data)
+          ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Sahana Patil\Desktop\Data_Extraction_Engine\src\extractor\web_extractor.py", line 177, in extract_web
+    results = asyncio.run(_extract_batch_async([url]))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\runners.py", line 190, in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\base_events.py", line 653, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\Sahana Patil\Desktop\Data_Extraction_Engine\src\extractor\web_extractor.py", line 141, in _extract_batch_async
+    async with async_playwright() as pw:
+  File "C:\Users\Sahana Patil\AppData\Roaming\Python\Python311\site-packages\playwright\async_api\_context_manager.py", line 46, in __aenter__
+    playwright = AsyncPlaywright(next(iter(done)).result())
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Sahana Patil\AppData\Roaming\Python\Python311\site-packages\playwright\_impl\_transport.py", line 120, in connect
+    self._proc = await asyncio.create_subprocess_exec(
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\subprocess.py", line 221, in create_subprocess_exec
+    transport, protocol = await loop.subprocess_exec(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\base_events.py", line 1694, in subprocess_exec
+    transport = await self._make_subprocess_transport(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\base_events.py", line 502, in _make_subprocess_transport
+    raise NotImplementedError
+NotImplementedError
+2026-03-29 13:36:36  ERROR     __main__ — Extraction failed for https://the-internet.herokuapp.com/tables
+Traceback (most recent call last):
+  File "C:\Users\Sahana Patil\Desktop\Data_Extraction_Engine\src\app.py", line 125, in <module>
+    raw = extract_web(input_data)
+          ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Sahana Patil\Desktop\Data_Extraction_Engine\src\extractor\web_extractor.py", line 177, in extract_web
+    results = asyncio.run(_extract_batch_async([url]))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\runners.py", line 190, in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\base_events.py", line 653, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\Sahana Patil\Desktop\Data_Extraction_Engine\src\extractor\web_extractor.py", line 141, in _extract_batch_async
+    async with async_playwright() as pw:
+  File "C:\Users\Sahana Patil\AppData\Roaming\Python\Python311\site-packages\playwright\async_api\_context_manager.py", line 46, in __aenter__
+    playwright = AsyncPlaywright(next(iter(done)).result())
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Sahana Patil\AppData\Roaming\Python\Python311\site-packages\playwright\_impl\_transport.py", line 120, in connect
+    self._proc = await asyncio.create_subprocess_exec(
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\subprocess.py", line 221, in create_subprocess_exec
+    transport, protocol = await loop.subprocess_exec(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\base_events.py", line 1694, in subprocess_exec
+    transport = await self._make_subprocess_transport(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\base_events.py", line 502, in _make_subprocess_transport
+    raise NotImplementedError
+NotImplementedError
+2026-03-29 13:36:36  ERROR     __main__ — Extraction failed for https://the-internet.herokuapp.com/tables
+Traceback (most recent call last):
+  File "C:\Users\Sahana Patil\Desktop\Data_Extraction_Engine\src\app.py", line 125, in <module>
+    raw = extract_web(input_data)
+          ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Sahana Patil\Desktop\Data_Extraction_Engine\src\extractor\web_extractor.py", line 177, in extract_web
+    results = asyncio.run(_extract_batch_async([url]))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\runners.py", line 190, in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\base_events.py", line 653, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\Sahana Patil\Desktop\Data_Extraction_Engine\src\extractor\web_extractor.py", line 141, in _extract_batch_async
+    async with async_playwright() as pw:
+  File "C:\Users\Sahana Patil\AppData\Roaming\Python\Python311\site-packages\playwright\async_api\_context_manager.py", line 46, in __aenter__
+    playwright = AsyncPlaywright(next(iter(done)).result())
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Sahana Patil\AppData\Roaming\Python\Python311\site-packages\playwright\_impl\_transport.py", line 120, in connect
+    self._proc = await asyncio.create_subprocess_exec(
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\subprocess.py", line 221, in create_subprocess_exec
+    transport, protocol = await loop.subprocess_exec(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\base_events.py", line 1694, in subprocess_exec
+    transport = await self._make_subprocess_transport(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\base_events.py", line 502, in _make_subprocess_transport
+    raise NotImplementedError
+NotImplementedError
+2026-03-29 13:36:36  ERROR     __main__ — Extraction failed for https://the-internet.herokuapp.com/tables
+Traceback (most recent call last):
+  File "C:\Users\Sahana Patil\Desktop\Data_Extraction_Engine\src\app.py", line 125, in <module>
+    raw = extract_web(input_data)
+          ^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Sahana Patil\Desktop\Data_Extraction_Engine\src\extractor\web_extractor.py", line 177, in extract_web
+    results = asyncio.run(_extract_batch_async([url]))
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\runners.py", line 190, in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\base_events.py", line 653, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "C:\Users\Sahana Patil\Desktop\Data_Extraction_Engine\src\extractor\web_extractor.py", line 141, in _extract_batch_async
+    async with async_playwright() as pw:
+  File "C:\Users\Sahana Patil\AppData\Roaming\Python\Python311\site-packages\playwright\async_api\_context_manager.py", line 46, in __aenter__
+    playwright = AsyncPlaywright(next(iter(done)).result())
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\Sahana Patil\AppData\Roaming\Python\Python311\site-packages\playwright\_impl\_transport.py", line 120, in connect
+    self._proc = await asyncio.create_subprocess_exec(
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\subprocess.py", line 221, in create_subprocess_exec
+    transport, protocol = await loop.subprocess_exec(
+                          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\base_events.py", line 1694, in subprocess_exec
+    transport = await self._make_subprocess_transport(
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python311\Lib\asyncio\base_events.py", line 502, in _make_subprocess_transport
+    raise NotImplementedError
+NotImplementedError
+2026-03-29 13:42:37  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:42:37  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:42:37  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:42:37  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:42:37  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:42:37  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:42:37  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:42:37  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:42:37  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:42:37  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:42:37  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:42:58  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:42:58  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:42:58  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:42:58  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:42:58  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:42:58  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:42:58  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:42:58  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:42:58  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:42:58  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:42:58  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:42:58  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:42:59  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:42:59  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:42:59  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:42:59  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:42:59  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:42:59  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:42:59  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:42:59  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:42:59  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:42:59  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:42:59  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:42:59  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:42:59  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:42:59  INFO      extractor.web_extractor — Web extraction started: https://quotes.toscrape.com/js
+2026-03-29 13:42:59  INFO      extractor.web_extractor — Web extraction started: https://quotes.toscrape.com/js
+2026-03-29 13:42:59  INFO      extractor.web_extractor — Web extraction started: https://quotes.toscrape.com/js
+2026-03-29 13:42:59  INFO      extractor.web_extractor — Web extraction started: https://quotes.toscrape.com/js
+2026-03-29 13:42:59  INFO      extractor.web_extractor — Web extraction started: https://quotes.toscrape.com/js
+2026-03-29 13:42:59  INFO      extractor.web_extractor — Web extraction started: https://quotes.toscrape.com/js
+2026-03-29 13:42:59  INFO      extractor.web_extractor — Web extraction started: https://quotes.toscrape.com/js
+2026-03-29 13:42:59  INFO      extractor.web_extractor — Web extraction started: https://quotes.toscrape.com/js
+2026-03-29 13:42:59  INFO      extractor.web_extractor — Web extraction started: https://quotes.toscrape.com/js
+2026-03-29 13:42:59  INFO      extractor.web_extractor — Web extraction started: https://quotes.toscrape.com/js
+2026-03-29 13:42:59  INFO      extractor.web_extractor — Web extraction started: https://quotes.toscrape.com/js
+2026-03-29 13:42:59  INFO      extractor.web_extractor — Web extraction started: https://quotes.toscrape.com/js
+2026-03-29 13:42:59  INFO      extractor.web_extractor — Web extraction started: https://quotes.toscrape.com/js
+2026-03-29 13:42:59  DEBUG     asyncio — Using proactor: IocpProactor
+2026-03-29 13:42:59  DEBUG     asyncio — Using proactor: IocpProactor
+2026-03-29 13:42:59  DEBUG     asyncio — Using proactor: IocpProactor
+2026-03-29 13:42:59  DEBUG     asyncio — Using proactor: IocpProactor
+2026-03-29 13:42:59  DEBUG     asyncio — Using proactor: IocpProactor
+2026-03-29 13:42:59  DEBUG     asyncio — Using proactor: IocpProactor
+2026-03-29 13:42:59  DEBUG     asyncio — Using proactor: IocpProactor
+2026-03-29 13:42:59  DEBUG     asyncio — Using proactor: IocpProactor
+2026-03-29 13:42:59  DEBUG     asyncio — Using proactor: IocpProactor
+2026-03-29 13:42:59  DEBUG     asyncio — Using proactor: IocpProactor
+2026-03-29 13:42:59  DEBUG     asyncio — Using proactor: IocpProactor
+2026-03-29 13:42:59  DEBUG     asyncio — Using proactor: IocpProactor
+2026-03-29 13:42:59  DEBUG     asyncio — Using proactor: IocpProactor
+2026-03-29 13:43:44  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:43:44  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:43:44  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:43:44  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:43:44  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:43:44  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:43:44  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:43:44  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:43:44  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:43:44  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:43:44  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:43:44  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:43:44  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:43:44  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:43:49  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:43:49  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:43:49  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:43:49  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:43:49  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:43:49  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:43:49  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:43:49  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:43:49  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:43:49  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:43:49  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:43:49  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:43:49  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:43:49  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:43:49  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:43:49  INFO      extractor.web_extractor — Batch web extraction started: 5 URLs
+2026-03-29 13:43:49  INFO      extractor.web_extractor — Batch web extraction started: 5 URLs
+2026-03-29 13:43:49  INFO      extractor.web_extractor — Batch web extraction started: 5 URLs
+2026-03-29 13:43:49  INFO      extractor.web_extractor — Batch web extraction started: 5 URLs
+2026-03-29 13:43:49  INFO      extractor.web_extractor — Batch web extraction started: 5 URLs
+2026-03-29 13:43:49  INFO      extractor.web_extractor — Batch web extraction started: 5 URLs
+2026-03-29 13:43:49  INFO      extractor.web_extractor — Batch web extraction started: 5 URLs
+2026-03-29 13:43:49  INFO      extractor.web_extractor — Batch web extraction started: 5 URLs
+2026-03-29 13:43:49  INFO      extractor.web_extractor — Batch web extraction started: 5 URLs
+2026-03-29 13:43:49  INFO      extractor.web_extractor — Batch web extraction started: 5 URLs
+2026-03-29 13:43:49  INFO      extractor.web_extractor — Batch web extraction started: 5 URLs
+2026-03-29 13:43:49  INFO      extractor.web_extractor — Batch web extraction started: 5 URLs
+2026-03-29 13:43:49  INFO      extractor.web_extractor — Batch web extraction started: 5 URLs
+2026-03-29 13:43:49  INFO      extractor.web_extractor — Batch web extraction started: 5 URLs
+2026-03-29 13:43:49  INFO      extractor.web_extractor — Batch web extraction started: 5 URLs
+2026-03-29 13:43:49  DEBUG     asyncio — Using proactor: IocpProactor
+2026-03-29 13:43:49  DEBUG     asyncio — Using proactor: IocpProactor
+2026-03-29 13:43:49  DEBUG     asyncio — Using proactor: IocpProactor
+2026-03-29 13:43:49  DEBUG     asyncio — Using proactor: IocpProactor
+2026-03-29 13:43:49  DEBUG     asyncio — Using proactor: IocpProactor
+2026-03-29 13:43:49  DEBUG     asyncio — Using proactor: IocpProactor
+2026-03-29 13:43:49  DEBUG     asyncio — Using proactor: IocpProactor
+2026-03-29 13:43:49  DEBUG     asyncio — Using proactor: IocpProactor
+2026-03-29 13:43:49  DEBUG     asyncio — Using proactor: IocpProactor
+2026-03-29 13:43:49  DEBUG     asyncio — Using proactor: IocpProactor
+2026-03-29 13:43:49  DEBUG     asyncio — Using proactor: IocpProactor
+2026-03-29 13:43:49  DEBUG     asyncio — Using proactor: IocpProactor
+2026-03-29 13:43:49  DEBUG     asyncio — Using proactor: IocpProactor
+2026-03-29 13:43:49  DEBUG     asyncio — Using proactor: IocpProactor
+2026-03-29 13:43:49  DEBUG     asyncio — Using proactor: IocpProactor
+2026-03-29 13:52:46  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:52:46  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:52:46  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:52:46  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:52:46  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:52:46  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:52:46  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:52:46  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:52:46  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:52:46  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:52:46  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:52:46  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:52:46  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:52:46  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:52:46  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:52:46  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:52:51  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:52:51  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:52:51  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:52:51  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:52:51  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:52:51  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:52:51  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:52:51  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:52:51  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:52:51  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:52:51  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:52:51  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:52:51  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:52:51  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:52:51  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:52:51  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:52:51  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:52:51  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:52:51  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:52:51  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:52:51  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:52:51  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:52:51  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:52:51  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:52:51  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:52:51  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:52:51  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:52:51  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:52:51  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:52:51  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:52:51  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:52:51  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:52:51  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:52:51  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:52:51  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:52:51  INFO      extractor.web_extractor — Web extraction started: https://webscraper.io/test-sites/e-commerce/allinone
+2026-03-29 13:52:51  INFO      extractor.web_extractor — Web extraction started: https://webscraper.io/test-sites/e-commerce/allinone
+2026-03-29 13:52:51  INFO      extractor.web_extractor — Web extraction started: https://webscraper.io/test-sites/e-commerce/allinone
+2026-03-29 13:52:51  INFO      extractor.web_extractor — Web extraction started: https://webscraper.io/test-sites/e-commerce/allinone
+2026-03-29 13:52:51  INFO      extractor.web_extractor — Web extraction started: https://webscraper.io/test-sites/e-commerce/allinone
+2026-03-29 13:52:51  INFO      extractor.web_extractor — Web extraction started: https://webscraper.io/test-sites/e-commerce/allinone
+2026-03-29 13:52:51  INFO      extractor.web_extractor — Web extraction started: https://webscraper.io/test-sites/e-commerce/allinone
+2026-03-29 13:52:51  INFO      extractor.web_extractor — Web extraction started: https://webscraper.io/test-sites/e-commerce/allinone
+2026-03-29 13:52:51  INFO      extractor.web_extractor — Web extraction started: https://webscraper.io/test-sites/e-commerce/allinone
+2026-03-29 13:52:51  INFO      extractor.web_extractor — Web extraction started: https://webscraper.io/test-sites/e-commerce/allinone
+2026-03-29 13:52:51  INFO      extractor.web_extractor — Web extraction started: https://webscraper.io/test-sites/e-commerce/allinone
+2026-03-29 13:52:51  INFO      extractor.web_extractor — Web extraction started: https://webscraper.io/test-sites/e-commerce/allinone
+2026-03-29 13:52:51  INFO      extractor.web_extractor — Web extraction started: https://webscraper.io/test-sites/e-commerce/allinone
+2026-03-29 13:52:51  INFO      extractor.web_extractor — Web extraction started: https://webscraper.io/test-sites/e-commerce/allinone
+2026-03-29 13:52:51  INFO      extractor.web_extractor — Web extraction started: https://webscraper.io/test-sites/e-commerce/allinone
+2026-03-29 13:52:51  INFO      extractor.web_extractor — Web extraction started: https://webscraper.io/test-sites/e-commerce/allinone
+2026-03-29 13:52:51  INFO      extractor.web_extractor — Web extraction started: https://webscraper.io/test-sites/e-commerce/allinone
+2026-03-29 13:52:51  INFO      extractor.web_extractor — Web extraction started: https://webscraper.io/test-sites/e-commerce/allinone
+2026-03-29 13:52:51  DEBUG     asyncio — Using proactor: IocpProactor
+2026-03-29 13:52:51  DEBUG     asyncio — Using proactor: IocpProactor
+2026-03-29 13:52:51  DEBUG     asyncio — Using proactor: IocpProactor
+2026-03-29 13:52:51  DEBUG     asyncio — Using proactor: IocpProactor
+2026-03-29 13:52:51  DEBUG     asyncio — Using proactor: IocpProactor
+2026-03-29 13:52:51  DEBUG     asyncio — Using proactor: IocpProactor
+2026-03-29 13:52:51  DEBUG     asyncio — Using proactor: IocpProactor
+2026-03-29 13:52:51  DEBUG     asyncio — Using proactor: IocpProactor
+2026-03-29 13:52:51  DEBUG     asyncio — Using proactor: IocpProactor
+2026-03-29 13:52:51  DEBUG     asyncio — Using proactor: IocpProactor
+2026-03-29 13:52:51  DEBUG     asyncio — Using proactor: IocpProactor
+2026-03-29 13:52:51  DEBUG     asyncio — Using proactor: IocpProactor
+2026-03-29 13:52:51  DEBUG     asyncio — Using proactor: IocpProactor
+2026-03-29 13:52:51  DEBUG     asyncio — Using proactor: IocpProactor
+2026-03-29 13:52:51  DEBUG     asyncio — Using proactor: IocpProactor
+2026-03-29 13:52:51  DEBUG     asyncio — Using proactor: IocpProactor
+2026-03-29 13:52:51  DEBUG     asyncio — Using proactor: IocpProactor
+2026-03-29 13:52:51  DEBUG     asyncio — Using proactor: IocpProactor
+2026-03-29 13:54:15  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:54:15  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:54:15  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:54:15  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:54:15  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:54:15  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:54:15  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:54:15  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:54:15  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:54:15  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:54:15  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:54:15  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:54:15  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:54:15  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:54:15  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:54:15  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:54:15  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:54:15  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:54:15  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:54:17  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:54:17  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:54:17  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:54:17  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:54:17  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:54:17  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:54:17  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:54:17  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:54:17  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:54:17  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:54:17  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:54:17  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:54:17  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:54:17  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:54:17  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:54:17  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:54:17  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:54:17  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:54:17  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:54:17  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:54:17  INFO      extractor.web_extractor — Web extraction started: https://data.cityofnewyork.us/api/views/kku6-nxdu/rows.csv?accessType=DOWNLOAD
+2026-03-29 13:54:17  INFO      extractor.web_extractor — Web extraction started: https://data.cityofnewyork.us/api/views/kku6-nxdu/rows.csv?accessType=DOWNLOAD
+2026-03-29 13:54:17  INFO      extractor.web_extractor — Web extraction started: https://data.cityofnewyork.us/api/views/kku6-nxdu/rows.csv?accessType=DOWNLOAD
+2026-03-29 13:54:17  INFO      extractor.web_extractor — Web extraction started: https://data.cityofnewyork.us/api/views/kku6-nxdu/rows.csv?accessType=DOWNLOAD
+2026-03-29 13:54:17  INFO      extractor.web_extractor — Web extraction started: https://data.cityofnewyork.us/api/views/kku6-nxdu/rows.csv?accessType=DOWNLOAD
+2026-03-29 13:54:17  INFO      extractor.web_extractor — Web extraction started: https://data.cityofnewyork.us/api/views/kku6-nxdu/rows.csv?accessType=DOWNLOAD
+2026-03-29 13:54:17  INFO      extractor.web_extractor — Web extraction started: https://data.cityofnewyork.us/api/views/kku6-nxdu/rows.csv?accessType=DOWNLOAD
+2026-03-29 13:54:17  INFO      extractor.web_extractor — Web extraction started: https://data.cityofnewyork.us/api/views/kku6-nxdu/rows.csv?accessType=DOWNLOAD
+2026-03-29 13:54:17  INFO      extractor.web_extractor — Web extraction started: https://data.cityofnewyork.us/api/views/kku6-nxdu/rows.csv?accessType=DOWNLOAD
+2026-03-29 13:54:17  INFO      extractor.web_extractor — Web extraction started: https://data.cityofnewyork.us/api/views/kku6-nxdu/rows.csv?accessType=DOWNLOAD
+2026-03-29 13:54:17  INFO      extractor.web_extractor — Web extraction started: https://data.cityofnewyork.us/api/views/kku6-nxdu/rows.csv?accessType=DOWNLOAD
+2026-03-29 13:54:17  INFO      extractor.web_extractor — Web extraction started: https://data.cityofnewyork.us/api/views/kku6-nxdu/rows.csv?accessType=DOWNLOAD
+2026-03-29 13:54:17  INFO      extractor.web_extractor — Web extraction started: https://data.cityofnewyork.us/api/views/kku6-nxdu/rows.csv?accessType=DOWNLOAD
+2026-03-29 13:54:17  INFO      extractor.web_extractor — Web extraction started: https://data.cityofnewyork.us/api/views/kku6-nxdu/rows.csv?accessType=DOWNLOAD
+2026-03-29 13:54:17  INFO      extractor.web_extractor — Web extraction started: https://data.cityofnewyork.us/api/views/kku6-nxdu/rows.csv?accessType=DOWNLOAD
+2026-03-29 13:54:17  INFO      extractor.web_extractor — Web extraction started: https://data.cityofnewyork.us/api/views/kku6-nxdu/rows.csv?accessType=DOWNLOAD
+2026-03-29 13:54:17  INFO      extractor.web_extractor — Web extraction started: https://data.cityofnewyork.us/api/views/kku6-nxdu/rows.csv?accessType=DOWNLOAD
+2026-03-29 13:54:17  INFO      extractor.web_extractor — Web extraction started: https://data.cityofnewyork.us/api/views/kku6-nxdu/rows.csv?accessType=DOWNLOAD
+2026-03-29 13:54:17  INFO      extractor.web_extractor — Web extraction started: https://data.cityofnewyork.us/api/views/kku6-nxdu/rows.csv?accessType=DOWNLOAD
+2026-03-29 13:54:17  INFO      extractor.web_extractor — Web extraction started: https://data.cityofnewyork.us/api/views/kku6-nxdu/rows.csv?accessType=DOWNLOAD
+2026-03-29 13:54:17  DEBUG     asyncio — Using proactor: IocpProactor
+2026-03-29 13:54:17  DEBUG     asyncio — Using proactor: IocpProactor
+2026-03-29 13:54:17  DEBUG     asyncio — Using proactor: IocpProactor
+2026-03-29 13:54:17  DEBUG     asyncio — Using proactor: IocpProactor
+2026-03-29 13:54:17  DEBUG     asyncio — Using proactor: IocpProactor
+2026-03-29 13:54:17  DEBUG     asyncio — Using proactor: IocpProactor
+2026-03-29 13:54:17  DEBUG     asyncio — Using proactor: IocpProactor
+2026-03-29 13:54:17  DEBUG     asyncio — Using proactor: IocpProactor
+2026-03-29 13:54:17  DEBUG     asyncio — Using proactor: IocpProactor
+2026-03-29 13:54:17  DEBUG     asyncio — Using proactor: IocpProactor
+2026-03-29 13:54:17  DEBUG     asyncio — Using proactor: IocpProactor
+2026-03-29 13:54:17  DEBUG     asyncio — Using proactor: IocpProactor
+2026-03-29 13:54:17  DEBUG     asyncio — Using proactor: IocpProactor
+2026-03-29 13:54:17  DEBUG     asyncio — Using proactor: IocpProactor
+2026-03-29 13:54:17  DEBUG     asyncio — Using proactor: IocpProactor
+2026-03-29 13:54:17  DEBUG     asyncio — Using proactor: IocpProactor
+2026-03-29 13:54:17  DEBUG     asyncio — Using proactor: IocpProactor
+2026-03-29 13:54:17  DEBUG     asyncio — Using proactor: IocpProactor
+2026-03-29 13:54:17  DEBUG     asyncio — Using proactor: IocpProactor
+2026-03-29 13:54:17  DEBUG     asyncio — Using proactor: IocpProactor
+2026-03-29 13:55:57  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:55:57  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:55:57  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:55:57  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:55:57  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:55:57  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:55:57  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:55:57  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:55:57  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:55:57  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:55:57  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:55:57  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:55:57  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:55:57  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:55:57  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:55:57  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:55:57  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:55:57  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:55:57  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:55:57  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:55:57  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:56:00  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:56:00  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:56:00  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:56:00  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:56:00  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:56:00  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:56:00  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:56:00  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:56:00  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:56:00  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:56:00  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:56:00  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:56:00  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:56:00  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:56:00  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:56:00  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:56:00  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:56:00  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:56:00  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:56:00  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:56:00  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:56:00  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:56:00  INFO      extractor.csv_loader — Excel loading started: C:\Users\SAHANA~1\AppData\Local\Temp\Financial Sample.xlsx
+2026-03-29 13:56:00  INFO      extractor.csv_loader — Excel loading started: C:\Users\SAHANA~1\AppData\Local\Temp\Financial Sample.xlsx
+2026-03-29 13:56:00  INFO      extractor.csv_loader — Excel loading started: C:\Users\SAHANA~1\AppData\Local\Temp\Financial Sample.xlsx
+2026-03-29 13:56:00  INFO      extractor.csv_loader — Excel loading started: C:\Users\SAHANA~1\AppData\Local\Temp\Financial Sample.xlsx
+2026-03-29 13:56:00  INFO      extractor.csv_loader — Excel loading started: C:\Users\SAHANA~1\AppData\Local\Temp\Financial Sample.xlsx
+2026-03-29 13:56:00  INFO      extractor.csv_loader — Excel loading started: C:\Users\SAHANA~1\AppData\Local\Temp\Financial Sample.xlsx
+2026-03-29 13:56:00  INFO      extractor.csv_loader — Excel loading started: C:\Users\SAHANA~1\AppData\Local\Temp\Financial Sample.xlsx
+2026-03-29 13:56:00  INFO      extractor.csv_loader — Excel loading started: C:\Users\SAHANA~1\AppData\Local\Temp\Financial Sample.xlsx
+2026-03-29 13:56:00  INFO      extractor.csv_loader — Excel loading started: C:\Users\SAHANA~1\AppData\Local\Temp\Financial Sample.xlsx
+2026-03-29 13:56:00  INFO      extractor.csv_loader — Excel loading started: C:\Users\SAHANA~1\AppData\Local\Temp\Financial Sample.xlsx
+2026-03-29 13:56:00  INFO      extractor.csv_loader — Excel loading started: C:\Users\SAHANA~1\AppData\Local\Temp\Financial Sample.xlsx
+2026-03-29 13:56:00  INFO      extractor.csv_loader — Excel loading started: C:\Users\SAHANA~1\AppData\Local\Temp\Financial Sample.xlsx
+2026-03-29 13:56:00  INFO      extractor.csv_loader — Excel loading started: C:\Users\SAHANA~1\AppData\Local\Temp\Financial Sample.xlsx
+2026-03-29 13:56:00  INFO      extractor.csv_loader — Excel loading started: C:\Users\SAHANA~1\AppData\Local\Temp\Financial Sample.xlsx
+2026-03-29 13:56:00  INFO      extractor.csv_loader — Excel loading started: C:\Users\SAHANA~1\AppData\Local\Temp\Financial Sample.xlsx
+2026-03-29 13:56:00  INFO      extractor.csv_loader — Excel loading started: C:\Users\SAHANA~1\AppData\Local\Temp\Financial Sample.xlsx
+2026-03-29 13:56:00  INFO      extractor.csv_loader — Excel loading started: C:\Users\SAHANA~1\AppData\Local\Temp\Financial Sample.xlsx
+2026-03-29 13:56:00  INFO      extractor.csv_loader — Excel loading started: C:\Users\SAHANA~1\AppData\Local\Temp\Financial Sample.xlsx
+2026-03-29 13:56:00  INFO      extractor.csv_loader — Excel loading started: C:\Users\SAHANA~1\AppData\Local\Temp\Financial Sample.xlsx
+2026-03-29 13:56:00  INFO      extractor.csv_loader — Excel loading started: C:\Users\SAHANA~1\AppData\Local\Temp\Financial Sample.xlsx
+2026-03-29 13:56:00  INFO      extractor.csv_loader — Excel loading started: C:\Users\SAHANA~1\AppData\Local\Temp\Financial Sample.xlsx
+2026-03-29 13:56:00  INFO      extractor.csv_loader — Excel loading started: C:\Users\SAHANA~1\AppData\Local\Temp\Financial Sample.xlsx
+2026-03-29 13:57:21  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:57:21  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:57:21  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:57:21  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:57:21  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:57:21  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:57:21  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:57:21  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:57:21  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:57:21  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:57:21  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:57:21  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:57:21  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:57:21  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:57:21  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:57:21  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:57:21  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:57:21  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:57:21  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:57:21  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:57:21  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:57:21  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:57:21  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:57:25  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:57:25  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:57:25  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:57:25  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:57:25  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:57:25  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:57:25  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:57:25  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:57:25  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:57:25  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:57:25  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:57:25  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:57:25  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:57:25  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:57:25  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:57:25  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:57:25  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:57:25  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:57:25  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:57:25  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:57:25  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:57:25  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:57:25  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:57:25  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:57:27  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:57:27  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:57:27  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:57:27  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:57:27  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:57:27  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:57:27  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:57:27  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:57:27  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:57:27  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:57:27  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:57:27  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:57:27  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:57:27  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:57:27  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:57:27  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:57:27  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:57:27  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:57:27  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:57:27  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:57:27  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:57:27  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:57:27  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:57:27  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:57:27  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 13:57:27  INFO      extractor.csv_loader — CSV loading started: C:\Users\SAHANA~1\AppData\Local\Temp\airtravel.csv
+2026-03-29 13:57:27  INFO      extractor.csv_loader — CSV loading started: C:\Users\SAHANA~1\AppData\Local\Temp\airtravel.csv
+2026-03-29 13:57:27  INFO      extractor.csv_loader — CSV loading started: C:\Users\SAHANA~1\AppData\Local\Temp\airtravel.csv
+2026-03-29 13:57:27  INFO      extractor.csv_loader — CSV loading started: C:\Users\SAHANA~1\AppData\Local\Temp\airtravel.csv
+2026-03-29 13:57:27  INFO      extractor.csv_loader — CSV loading started: C:\Users\SAHANA~1\AppData\Local\Temp\airtravel.csv
+2026-03-29 13:57:27  INFO      extractor.csv_loader — CSV loading started: C:\Users\SAHANA~1\AppData\Local\Temp\airtravel.csv
+2026-03-29 13:57:27  INFO      extractor.csv_loader — CSV loading started: C:\Users\SAHANA~1\AppData\Local\Temp\airtravel.csv
+2026-03-29 13:57:27  INFO      extractor.csv_loader — CSV loading started: C:\Users\SAHANA~1\AppData\Local\Temp\airtravel.csv
+2026-03-29 13:57:27  INFO      extractor.csv_loader — CSV loading started: C:\Users\SAHANA~1\AppData\Local\Temp\airtravel.csv
+2026-03-29 13:57:27  INFO      extractor.csv_loader — CSV loading started: C:\Users\SAHANA~1\AppData\Local\Temp\airtravel.csv
+2026-03-29 13:57:27  INFO      extractor.csv_loader — CSV loading started: C:\Users\SAHANA~1\AppData\Local\Temp\airtravel.csv
+2026-03-29 13:57:27  INFO      extractor.csv_loader — CSV loading started: C:\Users\SAHANA~1\AppData\Local\Temp\airtravel.csv
+2026-03-29 13:57:27  INFO      extractor.csv_loader — CSV loading started: C:\Users\SAHANA~1\AppData\Local\Temp\airtravel.csv
+2026-03-29 13:57:27  INFO      extractor.csv_loader — CSV loading started: C:\Users\SAHANA~1\AppData\Local\Temp\airtravel.csv
+2026-03-29 13:57:27  INFO      extractor.csv_loader — CSV loading started: C:\Users\SAHANA~1\AppData\Local\Temp\airtravel.csv
+2026-03-29 13:57:27  INFO      extractor.csv_loader — CSV loading started: C:\Users\SAHANA~1\AppData\Local\Temp\airtravel.csv
+2026-03-29 13:57:27  INFO      extractor.csv_loader — CSV loading started: C:\Users\SAHANA~1\AppData\Local\Temp\airtravel.csv
+2026-03-29 13:57:27  INFO      extractor.csv_loader — CSV loading started: C:\Users\SAHANA~1\AppData\Local\Temp\airtravel.csv
+2026-03-29 13:57:27  INFO      extractor.csv_loader — CSV loading started: C:\Users\SAHANA~1\AppData\Local\Temp\airtravel.csv
+2026-03-29 13:57:27  INFO      extractor.csv_loader — CSV loading started: C:\Users\SAHANA~1\AppData\Local\Temp\airtravel.csv
+2026-03-29 13:57:27  INFO      extractor.csv_loader — CSV loading started: C:\Users\SAHANA~1\AppData\Local\Temp\airtravel.csv
+2026-03-29 13:57:27  INFO      extractor.csv_loader — CSV loading started: C:\Users\SAHANA~1\AppData\Local\Temp\airtravel.csv
+2026-03-29 13:57:27  INFO      extractor.csv_loader — CSV loading started: C:\Users\SAHANA~1\AppData\Local\Temp\airtravel.csv
+2026-03-29 13:57:27  INFO      extractor.csv_loader — CSV loading started: C:\Users\SAHANA~1\AppData\Local\Temp\airtravel.csv
+2026-03-29 13:57:27  INFO      extractor.csv_loader — CSV loading started: C:\Users\SAHANA~1\AppData\Local\Temp\airtravel.csv
+2026-03-29 14:00:44  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 14:00:44  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 14:00:44  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 14:00:44  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 14:00:44  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 14:00:44  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 14:00:44  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 14:00:44  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 14:00:44  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 14:00:44  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 14:00:44  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 14:00:44  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 14:00:44  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 14:00:44  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 14:00:44  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 14:00:44  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 14:00:44  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 14:00:44  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 14:00:44  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 14:00:44  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 14:00:44  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 14:00:44  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 14:00:44  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 14:00:44  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 14:00:44  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 14:00:44  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 14:00:47  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 14:00:47  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 14:00:47  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 14:00:47  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 14:00:47  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 14:00:47  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 14:00:47  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 14:00:47  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 14:00:47  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 14:00:47  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 14:00:47  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 14:00:47  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 14:00:47  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 14:00:47  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 14:00:47  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 14:00:47  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 14:00:47  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 14:00:47  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 14:00:47  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 14:00:47  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 14:00:47  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 14:00:47  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 14:00:47  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 14:00:47  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 14:00:47  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 14:00:47  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 14:00:47  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 14:00:49  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 14:00:49  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 14:00:49  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 14:00:49  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 14:00:49  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 14:00:49  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 14:00:49  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 14:00:49  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 14:00:49  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 14:00:49  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 14:00:49  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 14:00:49  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 14:00:49  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 14:00:49  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 14:00:49  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 14:00:49  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 14:00:49  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 14:00:49  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 14:00:49  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 14:00:49  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 14:00:49  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 14:00:49  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 14:00:49  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 14:00:49  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 14:00:49  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 14:00:49  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 14:00:49  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 14:00:49  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 14:00:49  INFO      extractor.csv_loader — CSV loading started: C:\Users\SAHANA~1\AppData\Local\Temp\www_websites_built_with_bigcommerce.csv
+2026-03-29 14:00:49  INFO      extractor.csv_loader — CSV loading started: C:\Users\SAHANA~1\AppData\Local\Temp\www_websites_built_with_bigcommerce.csv
+2026-03-29 14:00:49  INFO      extractor.csv_loader — CSV loading started: C:\Users\SAHANA~1\AppData\Local\Temp\www_websites_built_with_bigcommerce.csv
+2026-03-29 14:00:49  INFO      extractor.csv_loader — CSV loading started: C:\Users\SAHANA~1\AppData\Local\Temp\www_websites_built_with_bigcommerce.csv
+2026-03-29 14:00:49  INFO      extractor.csv_loader — CSV loading started: C:\Users\SAHANA~1\AppData\Local\Temp\www_websites_built_with_bigcommerce.csv
+2026-03-29 14:00:49  INFO      extractor.csv_loader — CSV loading started: C:\Users\SAHANA~1\AppData\Local\Temp\www_websites_built_with_bigcommerce.csv
+2026-03-29 14:00:49  INFO      extractor.csv_loader — CSV loading started: C:\Users\SAHANA~1\AppData\Local\Temp\www_websites_built_with_bigcommerce.csv
+2026-03-29 14:00:49  INFO      extractor.csv_loader — CSV loading started: C:\Users\SAHANA~1\AppData\Local\Temp\www_websites_built_with_bigcommerce.csv
+2026-03-29 14:00:49  INFO      extractor.csv_loader — CSV loading started: C:\Users\SAHANA~1\AppData\Local\Temp\www_websites_built_with_bigcommerce.csv
+2026-03-29 14:00:49  INFO      extractor.csv_loader — CSV loading started: C:\Users\SAHANA~1\AppData\Local\Temp\www_websites_built_with_bigcommerce.csv
+2026-03-29 14:00:49  INFO      extractor.csv_loader — CSV loading started: C:\Users\SAHANA~1\AppData\Local\Temp\www_websites_built_with_bigcommerce.csv
+2026-03-29 14:00:49  INFO      extractor.csv_loader — CSV loading started: C:\Users\SAHANA~1\AppData\Local\Temp\www_websites_built_with_bigcommerce.csv
+2026-03-29 14:00:49  INFO      extractor.csv_loader — CSV loading started: C:\Users\SAHANA~1\AppData\Local\Temp\www_websites_built_with_bigcommerce.csv
+2026-03-29 14:00:49  INFO      extractor.csv_loader — CSV loading started: C:\Users\SAHANA~1\AppData\Local\Temp\www_websites_built_with_bigcommerce.csv
+2026-03-29 14:00:49  INFO      extractor.csv_loader — CSV loading started: C:\Users\SAHANA~1\AppData\Local\Temp\www_websites_built_with_bigcommerce.csv
+2026-03-29 14:00:49  INFO      extractor.csv_loader — CSV loading started: C:\Users\SAHANA~1\AppData\Local\Temp\www_websites_built_with_bigcommerce.csv
+2026-03-29 14:00:49  INFO      extractor.csv_loader — CSV loading started: C:\Users\SAHANA~1\AppData\Local\Temp\www_websites_built_with_bigcommerce.csv
+2026-03-29 14:00:49  INFO      extractor.csv_loader — CSV loading started: C:\Users\SAHANA~1\AppData\Local\Temp\www_websites_built_with_bigcommerce.csv
+2026-03-29 14:00:49  INFO      extractor.csv_loader — CSV loading started: C:\Users\SAHANA~1\AppData\Local\Temp\www_websites_built_with_bigcommerce.csv
+2026-03-29 14:00:49  INFO      extractor.csv_loader — CSV loading started: C:\Users\SAHANA~1\AppData\Local\Temp\www_websites_built_with_bigcommerce.csv
+2026-03-29 14:00:49  INFO      extractor.csv_loader — CSV loading started: C:\Users\SAHANA~1\AppData\Local\Temp\www_websites_built_with_bigcommerce.csv
+2026-03-29 14:00:49  INFO      extractor.csv_loader — CSV loading started: C:\Users\SAHANA~1\AppData\Local\Temp\www_websites_built_with_bigcommerce.csv
+2026-03-29 14:00:49  INFO      extractor.csv_loader — CSV loading started: C:\Users\SAHANA~1\AppData\Local\Temp\www_websites_built_with_bigcommerce.csv
+2026-03-29 14:00:49  INFO      extractor.csv_loader — CSV loading started: C:\Users\SAHANA~1\AppData\Local\Temp\www_websites_built_with_bigcommerce.csv
+2026-03-29 14:00:49  INFO      extractor.csv_loader — CSV loading started: C:\Users\SAHANA~1\AppData\Local\Temp\www_websites_built_with_bigcommerce.csv
+2026-03-29 14:00:49  INFO      extractor.csv_loader — CSV loading started: C:\Users\SAHANA~1\AppData\Local\Temp\www_websites_built_with_bigcommerce.csv
+2026-03-29 14:00:49  INFO      extractor.csv_loader — CSV loading started: C:\Users\SAHANA~1\AppData\Local\Temp\www_websites_built_with_bigcommerce.csv
+2026-03-29 14:00:49  INFO      extractor.csv_loader — CSV loading started: C:\Users\SAHANA~1\AppData\Local\Temp\www_websites_built_with_bigcommerce.csv
+2026-03-29 14:02:20  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 14:02:20  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 14:02:20  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 14:02:20  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 14:02:20  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 14:02:20  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 14:02:20  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 14:02:20  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 14:02:20  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 14:02:20  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 14:02:20  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 14:02:20  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 14:02:20  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 14:02:20  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 14:02:20  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 14:02:20  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 14:02:20  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 14:02:20  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 14:02:20  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 14:02:20  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 14:02:20  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 14:02:20  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 14:02:20  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 14:02:20  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 14:02:20  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 14:02:20  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 14:02:20  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 14:02:20  INFO      root — Logger initialised — writing to logs\app.log
+2026-03-29 14:02:20  INFO      root — Logger initialised — writing to logs\app.log

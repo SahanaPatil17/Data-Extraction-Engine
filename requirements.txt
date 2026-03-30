@@ -1,0 +1,15 @@
+# Multi-Source Data Extraction Engine — dependencies
+
+# Web scraping
+playwright>=1.43.0          # async browser automation
+
+# PDF extraction
+PyMuPDF>=1.24.0             # fitz — fast PDF text + metadata extraction
+
+# Tabular data
+pandas>=2.2.0               # CSV / TSV / Excel loading
+openpyxl>=3.1.0             # .xlsx engine for pandas
+xlrd>=2.0.1                 # .xls engine for pandas
+
+# UI
+streamlit>=1.34.0           # web dashboard
